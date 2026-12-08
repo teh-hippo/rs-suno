@@ -41,6 +41,6 @@ jobs:
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
       - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2
         with:
-          tool: cargo-deny@0.19.8
+          tool: cargo-deny@0.22.3
           fallback: none
       - run: cargo deny --locked --all-features check
