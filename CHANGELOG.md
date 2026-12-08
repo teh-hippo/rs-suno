@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.7](https://github.com/teh-hippo/rs-suno/compare/v0.42.6...v0.42.7) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate serde_json to v1.0.157 [security] ([8890344](https://github.com/teh-hippo/rs-suno/commit/88903441fc34aeeed2fa95fea0051b19d6fcf0af))
+
 ## [0.42.6](https://github.com/teh-hippo/rs-suno/compare/v0.42.5...v0.42.6) (2026-11-27)
 
 
