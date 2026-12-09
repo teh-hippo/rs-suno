@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.8](https://github.com/teh-hippo/rs-suno/compare/v0.42.7...v0.42.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate id3 to v1.17.6 ([82799cf](https://github.com/teh-hippo/rs-suno/commit/82799cf293f86cd89f39bc54f5244466a46dfb36))
+
 ## [0.42.7](https://github.com/teh-hippo/rs-suno/compare/v0.42.6...v0.42.7) (2026-12-08)
 
 
