@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.11](https://github.com/teh-hippo/rs-suno/compare/v0.42.10...v0.42.11) (2026-12-21)
+
+
+### Bug Fixes
+
+* **tls:** keep the ring provider under rustls 0.23.49's deprecation ([ab112fe](https://github.com/teh-hippo/rs-suno/commit/ab112feaa781a63f4c590206fe4dd1a79c8cea78))
+
 ## [0.42.10](https://github.com/teh-hippo/rs-suno/compare/v0.42.9...v0.42.10) (2026-12-15)
 
 
