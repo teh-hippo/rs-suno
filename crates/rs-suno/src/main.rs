@@ -54,6 +54,10 @@ async fn run() -> anyhow::Result<ExitCode> {
 /// Install the process-wide rustls provider. Fails only if one is already set,
 /// which cannot happen before `main` has run, but reporting it beats a panic:
 /// the exit-code contract is the CLI's whole interface to a scheduler.
+#[allow(
+    deprecated,
+    reason = "ring is chosen to avoid aws-lc-rs's C build on every release target; rustls deprecates it only for lacking post-quantum key exchange"
+)]
 fn install_crypto_provider() -> anyhow::Result<()> {
     rustls::crypto::ring::default_provider()
         .install_default()

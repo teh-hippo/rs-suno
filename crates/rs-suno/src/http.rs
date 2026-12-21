@@ -188,7 +188,7 @@ mod tests {
         // A refused local connection yields a reqwest error carrying the URL;
         // the adapter must strip it so a Clerk session id in the path (or any
         // download URL) never reaches shareable output (#250).
-        let _ = rustls::crypto::ring::default_provider().install_default();
+        let _ = crate::install_crypto_provider();
         let secret = "sess_LEAKED_SESSION_ID";
         let url = format!("http://127.0.0.1:1/v1/client/sessions/{secret}/tokens");
         let err = reqwest::Client::new()
