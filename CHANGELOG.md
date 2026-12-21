@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.12](https://github.com/teh-hippo/rs-suno/compare/v0.42.11...v0.42.12) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate rustls to v0.23.49 ([8052dec](https://github.com/teh-hippo/rs-suno/commit/8052dec73d7175e98c02658ebbbe91b93cec211c))
+
 ## [0.42.11](https://github.com/teh-hippo/rs-suno/compare/v0.42.10...v0.42.11) (2026-12-21)
 
 
