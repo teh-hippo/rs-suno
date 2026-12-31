@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.14](https://github.com/teh-hippo/rs-suno/compare/v0.42.13...v0.42.14) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate tokio to v1.55.1 ([6f5e0fd](https://github.com/teh-hippo/rs-suno/commit/6f5e0fd3a3f66f0e22088622e67043b13b6c4bec))
+
 ## [0.42.13](https://github.com/teh-hippo/rs-suno/compare/v0.42.12...v0.42.13) (2026-12-26)
 
 
