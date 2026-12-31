@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.15](https://github.com/teh-hippo/rs-suno/compare/v0.42.14...v0.42.15) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate thiserror to v2.0.27 ([2b1e42a](https://github.com/teh-hippo/rs-suno/commit/2b1e42a69601b712c3e395d0bc220e2b053de36c))
+
 ## [0.42.14](https://github.com/teh-hippo/rs-suno/compare/v0.42.13...v0.42.14) (2026-12-31)
 
 
