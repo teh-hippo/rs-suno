@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.42.16](https://github.com/teh-hippo/rs-suno/compare/v0.42.15...v0.42.16) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate reqwest to v0.13.6 ([b4f7386](https://github.com/teh-hippo/rs-suno/commit/b4f7386d9cb9006d2d782e6a218ebba69bda3003))
+
 ## [0.42.15](https://github.com/teh-hippo/rs-suno/compare/v0.42.14...v0.42.15) (2026-12-31)
 
 
